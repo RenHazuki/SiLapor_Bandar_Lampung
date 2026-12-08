@@ -1,6 +1,6 @@
 # SiLapor Bandar Lampung - JavaFX
 
-Project sederhana JavaFX untuk Kuis PBO Pertemuan 12. Tampilan dibuat sederhana dengan latar putih dan menu dasar agar mudah dipahami dan dikembangkan.
+Project sederhana JavaFX untuk Kuis PBO Pertemuan 12.
 
 ## Isi aplikasi
 - Form pengaduan: nama, kategori, lokasi, dan deskripsi.
